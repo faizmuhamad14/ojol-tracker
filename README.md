@@ -7,9 +7,6 @@ Fitur yang tersedia:
 - Pencatatan pemasukan
 - Pencatatan pengeluaran
 =======
-# ojol_tracker
-
-A new Flutter project.
 
 ## Getting Started
 
